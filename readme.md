@@ -236,23 +236,6 @@ Reframed expectations - model captures systematic patterns while respecting spor
 
 ---
 
-## 🎯 Recommendations
-
-### Immediate Improvements
-1. **Fix temporal leakage** - Implement rolling statistics using only pre-match data
-2. **Add FIFA rankings** - Official team strength ratings updated monthly
-3. **Recent form features** - Win streak, goals in last 5-10 matches
-4. **Head-to-head history** - Past results between specific teams
-
-### Advanced Modeling
-5. **Try ensemble methods** - Random Forest, XGBoost (expected R² = 0.30-0.40)
-6. **Hyperparameter tuning** - GridSearchCV for systematic optimization
-7. **Feature selection** - Recursive Feature Elimination (RFE)
-
-### Deployment
-8. **Save models** - Use joblib for production deployment
-9. **Create prediction API** - REST endpoint for match predictions
-10. **Monitor performance** - Track accuracy over time, retrain quarterly
 
 ---
 
