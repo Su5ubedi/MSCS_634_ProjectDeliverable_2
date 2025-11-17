@@ -236,9 +236,6 @@ Reframed expectations - model captures systematic patterns while respecting spor
 
 ---
 
-
----
-
 ## 📚 Conclusion
 
 This project successfully implements a regression modeling pipeline for international football match prediction. The **Ridge Regression** model achieves **R² = 0.2682** with **average error of ±1.44 goals**, which is strong performance given football's inherent unpredictability.
@@ -250,5 +247,3 @@ This project successfully implements a regression modeling pipeline for internat
 - Regularization provides stability for correlated features
 
 The analysis demonstrates that while football outcomes contain significant randomness, systematic patterns exist that machine learning can effectively capture for probabilistic prediction.
-
----
